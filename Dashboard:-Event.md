@@ -1,4 +1,4 @@
-## Event fonctionnalities
+## Event functionalities
 
 This section shows how to configure an event.
 
