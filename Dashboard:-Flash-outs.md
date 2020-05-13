@@ -21,7 +21,7 @@ Click on the **save** button to apply the changes.
 ### Create flashouts
 This action is only available for super admin and event admin users.
 
-You can create a new activity by clicking on the **+ Add a Flash Out** button.
+You can create a new flashout by clicking on the **+ Add a Flash Out** button.
 ![](https://storage.googleapis.com/csgames-storage/wiki/flash-out/create-flashout.png)
 
 After clicking on the create button, a form will appear.
@@ -34,7 +34,7 @@ After clicking on the create button, a form will appear.
 | Video url          | Youtube url of the video                                    | Optional | https://www.youtube.com/watch?v=-OHiEzz8oBw |
 | Video id (youtube) | Video id (prefill from the url if v= is present)            | Required | -OHiEzz8oBw      |
 
-Click on the **save** button to apply the changes.
+Click on the **Add +** button to apply the changes.
 
 ### Rank flashouts
 When the flashouts are open for ranking, all attendees can vote for their favorites flashouts. The flashouts are shown in a random order.
