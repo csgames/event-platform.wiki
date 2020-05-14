@@ -86,7 +86,7 @@ After clicking on the edit button, a modal will be prompt with a form to fill.
 ##### question form definition
 | Name                    | Description                                               | State    | Example       |
 |-------------------------|-----------------------------------------------------------|----------|---------------|
-| Your puzzle title here  | Question tile                                             | Required | Your title    |
+| Your puzzle title here  | Question title                                            | Required | Your title    |
 | Description             | Question description, in Markdown (FR and EN)             | Optional | Description   |
 | Puzzle type             | Category of the puzzle                                    | Required | Debugging     |
 | Validate type           | Type of validation                                        | Required | string        |
