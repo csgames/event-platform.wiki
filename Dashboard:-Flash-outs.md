@@ -13,8 +13,8 @@ After clicking on the setting button, a modal will be prompt with a form to fill
 #### flashouts setting form definition
 | Name           | Description                                                     | State    | Example          |
 |----------------|-----------------------------------------------------------------|----------|------------------|
-| Release date   | When attendees can view and rate the flashouts                  | Required | CS Games 2020    |
-| End date       | When attendees will no longer be able to see and rate flashouts | Required | CS Games 2020    |
+| Release date   | When attendees can view and rate the flashouts                  | Required | 13/03/2020       |
+| End date       | When attendees will no longer be able to see and rate flashouts | Required | 13/03/2020       |
 
 Click on the **save** button to apply the changes.
 
