@@ -1,4 +1,4 @@
-## Team functionalities
+## Team features
 
 This section shows how to configure event teams.
 
@@ -15,13 +15,13 @@ After clicking on the create button, a form will appear.
 | Name                    | Description                                               | State    | Example       |
 |-------------------------|-----------------------------------------------------------|----------|---------------|
 | Team name               | Unique team name for the event.                           | Required | Poly1         |
-| School                  | School associated to the team                             | Required if Sponsor is not defined | Polytechnique Montréal |
-| Sponsor                 | Sponsor associated to the team                            | Required if School is not defined | Mirego    |
+| School                  | School associated with the team                             | Required if Sponsor is not defined | Polytechnique Montréal |
+| Sponsor                 | Sponsor associated with the team                            | Required if School is not defined | Recursyve    |
 | Max team members        | Max team members for the team (from the tickets bought)   | Required | 11            |
 | First name              | First name of the team captain                            | Required | John.         |
 | Last name               | Last name of the team captain                             | Required | Doe           |
 | E-mail address          | Email of the team captain                                 | Required | jonh@test.com |
-| Show on competitions' scoreboards | If the team appear in the final scoreboard (ex: Hide test teams from scoreboard) | Optional | Checked
+| Show on competitions' scoreboards | If the team appears in the final scoreboard (ex: Hide test teams from the scoreboard) | Optional | Checked
 
 You can create the team by clicking on the **Add +** button.
 
@@ -39,14 +39,14 @@ Go to the [form information](#team-form-definition) for more information.
 Click on the **save** button to apply the changes.
 
 ### View the details of a team
-The team details view is available for all type of user.
-**Only the team captain, a super admin or a organizer can update the details of a team**
+The team details view is available for all types of user.
+**Only the team captain, a super admin or an organizer can update the details of a team**
 
 #### Super admin and organizers
-You can have acces to the team view by clicking on the eye in the team card.
+You can have access to the team view by clicking on the eye in the team card.
 ![](https://storage.googleapis.com/csgames-storage/wiki/team/view-team.png)
 
-#### Captain, Attendee, God parent
+#### Captain, Attendee, Godparent
 You have access to the team view directly from the team nav bar.
 ![](https://storage.googleapis.com/csgames-storage/wiki/team/team-view.png)
 
