@@ -1,4 +1,4 @@
-## Flashouts functionalities
+## Flashouts features
 
 This section shows how to configure event flashouts.
 
@@ -32,14 +32,14 @@ After clicking on the create button, a form will appear.
 |--------------------|-------------------------------------------------------------|----------|------------------|
 | School             | School to associate to the flashout.                        | Required | Polytechnique Montréal |
 | Video url          | Youtube url of the video                                    | Optional | https://www.youtube.com/watch?v=-OHiEzz8oBw |
-| Video id (youtube) | Video id (prefill from the url if v= is present)            | Required | -OHiEzz8oBw      |
+| Video id (youtube) | Video id (pre-fill from the url if v= is present)            | Required | -OHiEzz8oBw      |
 
 Click on the **Add +** button to apply the changes.
 
 ### Rank flashouts
-When the flashouts are open for ranking, all attendees can vote for their favorites flashouts. The flashouts are shown in a random order.
+When the flashouts are open for rankings, all attendees can vote for their favorites flashouts. The flashouts are shown in a random order.
 
 ![](https://storage.googleapis.com/csgames-storage/wiki/flash-out/rank-flashouts.png)
 
 1. You can rank a flashout from 1 to 5 stars.
-2. To save all your ranking, you need to click on the **Vote** button.
+2. To save all your rankings, you need to click on the **Vote** button.
