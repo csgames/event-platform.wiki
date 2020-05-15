@@ -1,4 +1,4 @@
-## Event functionalities
+## Event features
 
 This section shows how to configure event activities.
 
