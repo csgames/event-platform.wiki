@@ -1,10 +1,10 @@
-## Competition functionalities
+## Competition features
 
 This section shows how to configure event competitions.
 
 ### Competitions setting
 
-You edit flashouts setting by clicking on the setting button on the top right of the screen.
+You edit competitions setting by clicking on the setting button on the top right of the screen.
 ![](https://storage.googleapis.com/csgames-storage/wiki/competition/competition-setting.png)
 
 After clicking on the setting button, a modal will be prompt with a close option available to change.
@@ -32,7 +32,7 @@ After clicking on the create button, a form will appear.
 | Weight             | Global weight of the competition (For global ranking)       | Required | 5                |
 | Password           | Password of the competition                                 | Required | Password0        |
 | Competition in dashboard | If the competition if shown in the competition list   | Required | Not checked      |
-| Competition in live | If the competition can be access by attendees              | Required | Not checked      |
+| Competition in live | If the competition can be accessed by attendees              | Required | Not checked      |
 
 Click on the **Add +** button to apply the changes.
 
@@ -50,11 +50,11 @@ Go to the [form information](#competition-form-definition) for more information.
 Click on the **save** button to apply the changes.
 
 ### View the details of a competition
-The competition details view is available for all type of user.
+The competition details view is available for all types of user.
 **Only a director, a super admin or an organizer can update the details of a competition**
 
 #### Super admin, directors and organizers
-You can have acces to the competition view by clicking on the eye in the competition card.
+You can have access to the competition view by clicking on the eye in the competition card.
 ![](https://storage.googleapis.com/csgames-storage/wiki/competition/view-competition.png)
 
 #### Team captain and attendees
@@ -90,14 +90,14 @@ After clicking on the edit button, a modal will be prompt with a form to fill.
 | Description             | Question description, in Markdown (FR and EN)             | Optional | Description   |
 | Puzzle type             | Category of the puzzle                                    | Required | Debugging     |
 | Validate type           | Type of validation                                        | Required | string        |
-| Answser                 | The answer or an url if the validation is a function      | Optional | the_answer    |
-| Input type              | The input that the partipant will be answering the question | Required | string      |
-| Puzzle value            | The value of the question (use to calculate the winner)   | Required | 5             |
+| Answser                 | The answer or a url if the validation is a function      | Optional | the_answer    |
+| Input type              | The input that the participant will be answering the question | Required | string      |
+| Puzzle value            | The value of the question (used to calculate the winner)   | Required | 5             |
 
 1. You can change the language to edit the description of the question in the other supported languages.
 2. You can create the question by clicking on the **Save** button.
 
-You can see the list of questions in order that they were created below the descriptions
+You can see the list of questions in order that they were created below the descriptions.
 ![](https://storage.googleapis.com/csgames-storage/wiki/competition/question.png)
 
 1. You can click on the question card to expand the details.
@@ -115,4 +115,4 @@ You can click on the question card to expand the question details.
 You can now answer the question.
 ![](https://storage.googleapis.com/csgames-storage/wiki/competition/answer-question.png)
 
-Click on the **Submit** button to send the anwser.
+Click on the **Submit** button to send the answer.
