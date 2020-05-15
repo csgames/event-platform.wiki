@@ -1,4 +1,4 @@
-## Guide functionalities
+## Guide features
 
 This section shows how to configure an event guide.
 
@@ -55,8 +55,8 @@ Click on the **save** button to apply the changes.
 | Name                   | Description                             | State    | Example                          |
 |------------------------|-----------------------------------------|----------|----------------------------------|
 | Name of the hotel      | Name of the hotel                       | Required | Hotel Delta                      |
-| Addresss of the hotel  | Complete address of the hotel           | Required | 475 Avenue du Président-Kennedy, Montréal, QC H3A 1J7 |
-| Zoom on map            | Zoom to apply on google map preview     | Required | 15                               |
+| Address of the hotel  | Complete address of the hotel           | Required | 475 Avenue du Président-Kennedy, Montréal, QC H3A 1J7 |
+| Zoom on map            | Zoom to apply on Google map preview     | Required | 15                               |
 | Latitude               | Hotel latitude coordinate (Google maps) | Required | 45.5063079                       |
 | Longitude              | Hotel longitude coordinate (Google maps)| Required | -73.5709885                      |
 
@@ -68,8 +68,8 @@ Click on the **save** button to apply the changes.
 | Name                   | Description                              | State    | Example                         |
 |------------------------|------------------------------------------|----------|---------------------------------|
 | Name of the school     | Name of the school                       | Required | ETS.                            |
-| Addresss of the hotel  | Complete address of the school           | Required | 1100 Notre-Dame St W, Montreal, Quebec H3C 1K3 |
-| Zoom on map            | Zoom to apply on google map preview      | Required | 15                              |
+| Address of the hotel  | Complete address of the school           | Required | 1100 Notre-Dame St W, Montreal, Quebec H3C 1K3 |
+| Zoom on map            | Zoom to apply on Google map preview      | Required | 15                              |
 | Latitude               | School latitude coordinate (Google maps) | Required | 45.494546                       |
 | Longitude              | School longitude coordinate (Google maps)| Required | -73.5644351                     |
 
@@ -93,7 +93,7 @@ Click on the **save** button to apply the changes.
 
 | Name                   | Description                              | State    | Example                         |
 |------------------------|------------------------------------------|----------|---------------------------------|
-| Zoom on map            | Zoom to apply on google map preview      | Required | 15                              |
+| Zoom on map            | Zoom to apply on Google map preview      | Required | 15                              |
 | Latitude               | Center latitude coordinate (Google maps) | Required | 45.494546                       |
 | Longitude              | Center longitude coordinate (Google maps)| Required | -73.5644351                     |
 
@@ -110,7 +110,7 @@ Click on the **save** button to apply the changes.
 
 | Name                   | Description                              | State    | Example                         |
 |------------------------|------------------------------------------|----------|---------------------------------|
-| Zoom on map            | Zoom to apply on google map preview      | Required | 15                              |
+| Zoom on map            | Zoom to apply on Google map preview      | Required | 15                              |
 | Latitude               | Center latitude coordinate (Google maps) | Required | 45.494546                       |
 | Longitude              | Center longitude coordinate (Google maps)| Required | -73.5644351                     |
 
