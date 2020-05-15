@@ -1,4 +1,4 @@
-## Puzzle Hero functionalities
+## Puzzle Hero features
 
 This section shows how to configure event puzzle hero.
 
@@ -17,7 +17,7 @@ After clicking on the setting button, a modal will be prompt with a form to fill
 | Release date   | When attendees can view and answer puzzle hero                      | Required | 13/03/2020   |
 | End date       | When attendees will no longer be able to see and answer puzzle hero | Required | 13/03/2020   |
 | Scoreboard end date | When attendees will no longer be able to see the scoreboard    | Required | 13/03/2020   |
-| Open           | If the puzzzle hero can be seen and answer by attendees             | Optional | Checked      |
+| Open           | If the puzzzle hero can be seen and answers by attendees             | Optional | Checked      |
 
 Click on the **save** button to apply the changes.
 
@@ -68,12 +68,12 @@ After clicking on the button, a modal will be prompt with a form to fill. You ca
 ##### Puzzle form definition
 | Name                    | Description                                               | State    | Example       |
 |-------------------------|-----------------------------------------------------------|----------|---------------|
-| Your puzzle title here  | Puzzle tilte                                              | Required | Your title    |
+| Your puzzle title here  | Puzzle title                                              | Required | Your title    |
 | Description             | Puzzle description, in Markdown (FR and EN)               | Optional | Description   |
 | Puzzle type             | Category of the puzzle                                    | Required | Debugging     |
 | Validate type           | Type of validation                                        | Required | string        |
-| Answser                 | The answer or an url if the validation is a function      | Optional | the_answer    |
-| Input type              | The input that the partipant will be answering the puzzle | Required | string        |
+| Answer                 | The answer or a url if the validation is a function      | Optional | the_answer    |
+| Input type              | The input that the participant will be answering the puzzle | Required | string        |
 | Puzzle value            | The value of the puzzle (use for the scoreboard)          | Required | 5             |
 
 #### View puzzle options
@@ -89,7 +89,7 @@ After clicking on the tile, two options will appear.
 2. To add a puzzle to the chain, click on the **Add +** button, see the [form information](#puzzle-form-definition) for more information.
 
 #### Puzzle chain logic
-A puzzle can have more then one children. This means that you can create branches to a chain. A complex chain can looks like this
+A puzzle can have more than one child. This means that you can create branches to a chain. A complex chain can look like this.
 ![](https://storage.googleapis.com/csgames-storage/wiki/puzzle-hero/complex-chain.png)
 
 ### Answer to a puzzle
@@ -104,7 +104,7 @@ You can see the list of available tracks.
 ![](https://storage.googleapis.com/csgames-storage/wiki/puzzle-hero/tracks-puzzle-details.png)
 
 1. When a green check is on the puzzle tile, it means that the puzzle has been answered correctly.
-2. When a yellow clock is present on the puzzle tile, it means that the puzzle answer need to be accepted manually.
+2. When a yellow clock is present on the puzzle tile, it means that the puzzle answer needs to be accepted manually.
 3. When a red lock is on the puzzle card, it means that the puzzle is blocked. You need to answer the previous puzzle to unlock it.
 
 To answer a puzzle, you need to click on a puzzle tile.
@@ -112,7 +112,7 @@ To answer a puzzle, you need to click on a puzzle tile.
 After clicking on the tile, a modal will be prompt where you can enter the answer.
 ![](https://storage.googleapis.com/csgames-storage/wiki/puzzle-hero/answer-puzzle.png)
 
-Click on the **Validate** button to send your answer. If the validation is not set to manual, you will know automatically if the answer is right. If the validation type is set to manual, the puzzle puzzle will be in the *waiting for validation mode*.
+Click on the **Validate** button to send your answer. If the validation is not set to manual, you will know automatically if the answer is right. If the validation type is set to manual, the puzzle will be in the *waiting for validation mode*.
 
 ### Validate puzzle answers
 This action is only available for super admin and event admin users.
@@ -131,5 +131,5 @@ The validate a team answer, you can click on the **Validate** button.
 1. Accept the answer by clicking on the **Accept** button.
 2. Refuse the answer by clicking on the **Refuse** button.
 
-If the answer is refused, the team the answered the puzzle will see a red cross on the puzzle tile
+If the answer is refused, the team that answered the puzzle will see a red cross on the puzzle tile
 ![](https://storage.googleapis.com/csgames-storage/wiki/puzzle-hero/refuse-answer.png)
