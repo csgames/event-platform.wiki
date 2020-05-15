@@ -1,4 +1,4 @@
-## Sponsor functionalities
+## Sponsor features
 
 This section shows how to configure event sponsors.
 
@@ -20,7 +20,7 @@ After clicking on the create button, a form will appear.
 |-------------------------|-----------------------------------------------------------|----------|---------------|
 | Sponsor name            | Name of the company sponsoring                            | Required | Recursyve     |
 | Description             | A description of the company to show to the participants  | Required | Hi there!     |
-| Website                 | Company website (it will be show with the description)    | Required | http://...    |
+| Website                 | Company website (it will be shown with the description)    | Required | http://...    |
 | Link to image           | Url to the company logo                                   | Required | http://...    |
 
 You can create the sponsor by clicking on the **Add +** button.
@@ -34,7 +34,7 @@ After clicking on the logo, three options will appear.
 
 1. You can update the sponsor details by clicking on the update button. A modal will be prompt with a form to fill. Go to the [form information](#sponsor-form-definition) for more information.
 ![](https://storage.googleapis.com/csgames-storage/wiki/sponsor/update-sponsor-details.png)
-2. You can update the size of the sponsor logo and add some padding the it by clicking on the image button. You can now update the width and height factor (1 = 100%) and the padding of the sponsor logo for the web and the mobile app.
+2. You can update the size of the sponsor logo and add some padding by clicking on the image button. You can now update the width and height factor (1 = 100%) and the padding of the sponsor logo for the web and the mobile app.
 ![](https://storage.googleapis.com/csgames-storage/wiki/sponsor/sponsor-positionning.png)
 3. You can preview what the attendees will see about the sponsor by clicking on the information button.
 ![](https://storage.googleapis.com/csgames-storage/wiki/sponsor/sponsor-preview.png)
